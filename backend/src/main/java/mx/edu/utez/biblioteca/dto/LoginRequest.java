@@ -1,0 +1,7 @@
+//Son DTOs (record) que sirven como moldes limpios para recibir únicamente los datos que manda
+// la app Android en formato JSON (matrícula, contraseña o el UID del chip NFC) sin exponer
+// directamente nuestras entidades de base de datos.
+
+package mx.edu.utez.biblioteca.dto;
+
+public record LoginRequest(String matricula, String password) {}
